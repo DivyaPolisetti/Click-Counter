@@ -1,0 +1,47 @@
+/* Write your CSS here */
+.click-counter-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.heading {
+  color: #2d3a35;
+  font-size: 40px;
+  font-family: 'Roboto';
+  margin-bottom: 28px;
+  font-weight: bold;
+}
+.para {
+  color: #2d3a35;
+  font-size: 20px;
+  font-family: 'Roboto';
+  margin-bottom: 24px;
+}
+.button {
+  padding: 14px;
+  color: white;
+  font-size: 20px;
+  font-family: 'Roboto';
+  background-color: #007bff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  outline: none;
+}
+.count {
+  color: #c20a72;
+  font-family: 'Roboto';
+}
+@media (min-width:768px)
+{
+  .heading
+  {
+    font-size: 50px;
+
+  }
+  .para{
+    font-size: 30px;
+  }
+}
